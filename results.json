@@ -1,0 +1,18 @@
+{
+  "train": 464,
+  "test": 157,
+  "test_months": [
+    "2024-10",
+    "2024-11",
+    "2024-12"
+  ],
+  "test_prevalence": 0.2866,
+  "station": {
+    "roc_auc": 0.5324,
+    "average_precision": 0.3006
+  },
+  "weather": {
+    "roc_auc": 0.5301,
+    "average_precision": 0.2968
+  }
+}

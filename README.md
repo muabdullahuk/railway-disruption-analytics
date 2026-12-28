@@ -1,2 +1,28 @@
-# railway-disruption-analytics
-Rail incident classification across four stations with a chronological holdout and a weather feature comparison.
+# Does monthly weather help classify reported incidents?
+
+**Result.** Across 157 held-out railway incidents, adding weather to a station-only logistic model slightly reduced average precision from 0.301 to 0.297. The positive fraction was 0.287. There is little evidence here that these monthly summaries add predictive value.
+
+| Features | ROC AUC | Average precision |
+|---|---:|---:|
+| Station | 0.5324 | 0.3006 |
+| Station and weather | 0.5301 | 0.2968 |
+
+Train on 464 earlier records and test on October–December 2024. Splitting by month keeps station-month weather observations from crossing that boundary. The small number of distinct station-months limits precision. The target is an incident type among reported offences. The study cannot estimate train delays or incident rates without delay labels and exposure data.
+
+## Input contract
+
+Supply date, station, disorder_flag (0/1), temperature_avg_c, humidity_avg and precipitation. The latter three are monthly aggregates. Crime type is intentionally excluded because it determines the label.
+
+## Run locally
+
+Use Python 3.12 in a fresh virtual environment from the repository root.
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest -v
+python study.py /path/to/final_merged_dataset.csv
+```
+
+## Provenance and scope
+
+Independent, AI-assisted extension of my crime-data and classification contribution to a University of Westminster group brief involving LNER. The original team supplied complementary weather and football work. This repository contains a new time-based comparison. No employer affiliation or operational deployment is implied. Group files remain private.
