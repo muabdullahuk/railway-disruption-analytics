@@ -25,4 +25,4 @@ python study.py /path/to/final_merged_dataset.csv
 
 ## Provenance and scope
 
-Independent, AI-assisted extension of my crime-data and classification contribution to a University of Westminster group brief involving LNER. The original team supplied complementary weather and football work. This repository contains a new time-based comparison. No employer affiliation or operational deployment is implied. Group files remain private.
+Independent extension of my crime-data and classification contribution to a University of Westminster group brief involving LNER. The original team supplied complementary weather and football work. This repository contains a new time-based comparison. No employer affiliation or operational deployment is implied. Group files remain private.
