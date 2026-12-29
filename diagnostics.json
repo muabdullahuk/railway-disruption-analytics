@@ -1,0 +1,110 @@
+{
+  "2024-07": {
+    "train": 173,
+    "test": 175,
+    "test_months": [
+      "2024-05",
+      "2024-06",
+      "2024-07"
+    ],
+    "test_prevalence": 0.2914,
+    "station": {
+      "roc_auc": 0.5329,
+      "average_precision": 0.305
+    },
+    "weather": {
+      "roc_auc": 0.5225,
+      "average_precision": 0.2983
+    }
+  },
+  "2024-08": {
+    "train": 234,
+    "test": 168,
+    "test_months": [
+      "2024-06",
+      "2024-07",
+      "2024-08"
+    ],
+    "test_prevalence": 0.3036,
+    "station": {
+      "roc_auc": 0.537,
+      "average_precision": 0.3209
+    },
+    "weather": {
+      "roc_auc": 0.5394,
+      "average_precision": 0.3271
+    }
+  },
+  "2024-09": {
+    "train": 286,
+    "test": 178,
+    "test_months": [
+      "2024-07",
+      "2024-08",
+      "2024-09"
+    ],
+    "test_prevalence": 0.2809,
+    "station": {
+      "roc_auc": 0.5296,
+      "average_precision": 0.2945
+    },
+    "weather": {
+      "roc_auc": 0.5434,
+      "average_precision": 0.3066
+    }
+  },
+  "2024-10": {
+    "train": 348,
+    "test": 175,
+    "test_months": [
+      "2024-08",
+      "2024-09",
+      "2024-10"
+    ],
+    "test_prevalence": 0.2857,
+    "station": {
+      "roc_auc": 0.5429,
+      "average_precision": 0.3045
+    },
+    "weather": {
+      "roc_auc": 0.5536,
+      "average_precision": 0.3209
+    }
+  },
+  "2024-11": {
+    "train": 402,
+    "test": 177,
+    "test_months": [
+      "2024-09",
+      "2024-10",
+      "2024-11"
+    ],
+    "test_prevalence": 0.2768,
+    "station": {
+      "roc_auc": 0.5274,
+      "average_precision": 0.2873
+    },
+    "weather": {
+      "roc_auc": 0.5179,
+      "average_precision": 0.2819
+    }
+  },
+  "2024-12": {
+    "train": 464,
+    "test": 157,
+    "test_months": [
+      "2024-10",
+      "2024-11",
+      "2024-12"
+    ],
+    "test_prevalence": 0.2866,
+    "station": {
+      "roc_auc": 0.5324,
+      "average_precision": 0.3006
+    },
+    "weather": {
+      "roc_auc": 0.5301,
+      "average_precision": 0.2968
+    }
+  }
+}

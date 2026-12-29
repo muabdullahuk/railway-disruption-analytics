@@ -15,7 +15,11 @@ def evaluate(df):
     if len(periods)<6 or dates.isna().any():
         raise ValueError('Need six or more valid months')
     train = dates < periods[-3]
+    if not df.disorder_flag.isin([0, 1]).all():
+        raise ValueError("Expected binary disorder flags")
     y = df.disorder_flag.astype(int)
+    if any(y[mask].nunique() != 2 for mask in (train, ~train)):
+        raise ValueError("Both periods must contain both classes")
     results = {'train':int(train.sum()), 'test':int((~train).sum()),
                'test_months':list(map(str, periods[-3:])),
                'test_prevalence':round(y[~train].mean(),4)}
