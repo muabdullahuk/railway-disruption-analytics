@@ -15,6 +15,8 @@ def evaluate(df):
     if len(periods)<6 or dates.isna().any():
         raise ValueError('Need six or more valid months')
     train = dates < periods[-3]
+    if periods != list(pd.period_range(periods[0], periods[-1], freq="M")):
+        raise ValueError("Consecutive calendar months required")
     if not df.disorder_flag.isin([0, 1]).all():
         raise ValueError("Expected binary disorder flags")
     y = df.disorder_flag.astype(int)
