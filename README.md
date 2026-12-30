@@ -11,6 +11,10 @@
 
 Train on 464 earlier records and test on October–December 2024. Splitting by month keeps station-month weather observations from crossing that boundary. The small number of distinct station-months limits precision. The target is an incident type among reported offences. The study cannot estimate train delays or incident rates without delay labels and exposure data.
 
+## Why the sample size differs from the original project
+
+The university project tested 125 of the 621 incidents. This follow-up instead reserves every incident from October through December 2024, giving 157 test records. The later split asks whether weather helps rank disorder reports in unseen months. Its average precision cannot be compared directly with the original model’s count of false alarms at a fixed threshold.
+
 ## Input contract
 
 Supply date, station, disorder_flag (0/1), temperature_avg_c, humidity_avg and precipitation. The latter three are monthly aggregates. Crime type is intentionally excluded because it determines the label.
